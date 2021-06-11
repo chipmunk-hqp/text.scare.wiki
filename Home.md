@@ -1,1 +1,1 @@
-Welcome to the text.scare wiki!
+Welcome to the text.scare wiki this wiki has somthing
