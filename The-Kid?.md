@@ -1,2 +1,3 @@
-when turning files into .mp4 files you might see a kid in the video this is my friends cousin
+when turning files into .mp4 files you might see a kid in the video this is my friend's cousin
 nothing weird about that right?
+anyway, you might not know what a scary game is so horror game is a video game genre centered on horror fiction and typically designed to scare the player. Unlike most other video game genres, which are classified by their gameplay, horror games are nearly always based on narrative or visual presentation and use a variety of gameplay types.
